@@ -21,7 +21,6 @@
 | 方法论（从作业到题解的五步法） | [docs/methodology.md](docs/methodology.md) |
 | 经验萃取（分批踩坑与规则） | [docs/lessons.md](docs/lessons.md) |
 | 进度与消耗台账 | [docs/progress.md](docs/progress.md) |
-| GitHub 发布清单 | [docs/github-setup.md](docs/github-setup.md) |
 | 路线图（后续扩建方向） | [docs/roadmap.md](docs/roadmap.md) |
 
 ## 快速开始

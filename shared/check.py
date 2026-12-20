@@ -38,11 +38,11 @@ def find_gxx(arg=None):
             return p
     # WinLibs (winget) / MSYS2 常见位置的兜底
     candidates = [
-        Path(r"C:\Users\admin\AppData\Local\Microsoft\WinGet\Packages"),
+        Path.home() / "AppData" / "Local" / "Microsoft" / "WinGet" / "Packages",
         Path(r"C:\Program Files\WinLibs"),
-        Path(r"C:\msys64\ucrt64\bin"),
-        Path(r"D:\msys64\ucrt64\bin"),
-        Path(r"D:\msys64\mingw64\bin"),
+        Path(os.environ.get("MSYS2_ROOT", r"C:\msys64")),
+        Path(os.environ.get("MSYS2_ROOT", r"C:\msys64")) / "ucrt64",
+        Path(os.environ.get("MSYS2_ROOT", r"C:\msys64")) / "mingw64",
     ]
     for base in candidates:
         if base.exists():

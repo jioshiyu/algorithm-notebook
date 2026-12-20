@@ -2,7 +2,7 @@
 
 > 记录每题的工作量与 token 消耗，用于回答两个问题：**这题值不值**、**同类题下次能省多少**。
 > 消耗口径：DSH 会话 `totalTokens`（含缓存读取），按题前后快照差分；单题记录含少量规划开销。
-> 统计：`python D:\Projects\workbench\scripts\session_stats.py --json`。
+> 统计口径：DSH 会话 token 统计（会话累计与题前/题后快照差分）。
 
 ## 总览
 
@@ -44,4 +44,4 @@
 - 首批含「读 16 份报告 + 建仓库 + 装工具链」，单题均摊偏高；
 - 第二批起按题前后快照拆分，误差主要来自同一轮内的文档整理；
 - 后续（最小机器、顶点覆盖、旅行规划）三范式/多解题预计单题 0.8–1.2M。
-- **发布状态**：已推送 GitHub → <https://github.com/jioshiyu/algorithm-notebook>（`main`，CI 首跑通过）；操作记录见 [github-setup.md](github-setup.md)。
+- **发布状态**：已推送 GitHub → <https://github.com/jioshiyu/algorithm-notebook>（`main`，CI 通过）。
